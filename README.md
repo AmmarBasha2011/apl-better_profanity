@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة better_profanity للغة APL
 
 مكتبة better_profanity للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `better_profanity`.
